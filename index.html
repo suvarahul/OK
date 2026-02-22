@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Shayari Writer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Application Shayari Writer</h1>
+    <p class="subtitle">Generate a complete formal application with a poetic shayari touch.</p>
+
+    <form id="app-form" class="controls">
+      <label for="type">Application type</label>
+      <select id="type" required>
+        <option value="leave">Leave Application</option>
+        <option value="job">Job Application</option>
+        <option value="scholarship">Scholarship Application</option>
+      </select>
+
+      <div class="grid-2">
+        <div>
+          <label for="recipient">Recipient</label>
+          <input id="recipient" type="text" placeholder="e.g., The Principal" required />
+        </div>
+        <div>
+          <label for="sender">Your name</label>
+          <input id="sender" type="text" placeholder="e.g., Aisha Khan" required />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label for="duration">Duration (optional)</label>
+          <input id="duration" type="text" placeholder="e.g., 3 days / 10 June to 12 June" />
+        </div>
+        <div>
+          <label for="tone">Tone</label>
+          <select id="tone">
+            <option value="formal">Formal</option>
+            <option value="warm">Warm</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="reason">Reason / details</label>
+      <textarea id="reason" rows="4" placeholder="Briefly explain your reason..." required></textarea>
+
+      <button type="submit" id="generate">Generate Application Shayari</button>
+    </form>
+
+    <article class="card" id="output" aria-live="polite">
+      Fill details and click <strong>Generate Application Shayari</strong>.
+    </article>
+
+    <button id="copy" class="copy-btn" type="button">Copy Full Application</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
